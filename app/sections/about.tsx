@@ -4,7 +4,7 @@ import {JSX} from "react";
 
 export const About = () : JSX.Element => {
     return (
-        <div className="flex ml-30 mt-10">
+        <div className="flex ml-30 mt-17">
             <Image src={myImage} alt="profile" className="w-[10rem] rounded-sm shadow-sm"></Image>
             <div className="flex-col ml-5 mr-5 rounded-sm shadow-md p-3 right-slide bg-opacity-95">
                 <h1 className="text-3xl ml-20 text-center">안녕하세요. <br/> "도전을 통한 성장을 추구하는 개발자" 김영관입니다.</h1>
